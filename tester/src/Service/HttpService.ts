@@ -1,0 +1,9 @@
+import { Inject, Injectable, Optional } from "@nestjs/common";
+
+@Injectable()
+
+export class HttpService<T>{
+    constructor(@Optional() @Inject(token: 'HTTP_OPTIONS') private httpClient: T){
+
+    }
+}
